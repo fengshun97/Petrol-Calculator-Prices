@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-03",
-  "validUntil": "2026-12-09",
+  "updatedAt": "2026-12-10",
+  "validUntil": "2026-12-16",
   "source": "MoF weekly APM retail prices (Peninsular Malaysia) — https://www.mof.gov.my/portal/ms/berita/siaran-media/harga-minyak",
   "note": "These are unsubsidised pump / market prices (RM per litre), not subsidy rates. Subsidy rates stay in the app as FUEL_PRICE_RATES.",
   "market": {
     "RON95": 3.42,
-    "Diesel": 4.42,
-    "RON97": 3.65
+    "Diesel": 4.37,
+    "RON97": 3.75
   },
   "prices": {
-    "Subsidy Diesel Cash Card": 4.42,
-    "BUDI Diesel": 4.42,
+    "Subsidy Diesel Cash Card": 4.37,
+    "BUDI Diesel": 4.37,
     "Subsidy Petrol Cash Card": 3.42,
     "Budi 95": 3.42,
-    "E-nelayan": 4.42,
-    "Taxi / Bus": 4.42
+    "E-nelayan": 4.37,
+    "Taxi / Bus": 4.37
   }
 }
